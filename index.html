@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Шаурма · Старая Кухня</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">✦</span>
+      <span>Старая Кухня<small>Шаурма · с 1998</small></span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="menu.html">Меню</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">Рецепты, проверенные временем</span>
+      <h1>Настоящая <em>шаурма</em></h1>
+
+      <div class="shawarma-stage" aria-hidden="true">
+        <svg class="shawarma-svg" viewBox="0 0 260 380">
+          <!-- тень -->
+          <ellipse cx="130" cy="358" rx="66" ry="9" fill="rgba(42,36,28,.10)"/>
+
+          <!-- пар -->
+          <g class="steam">
+            <path class="steam-1" d="M100 85 Q90 65 100 45 Q110 25 100 5"/>
+            <path class="steam-2" d="M130 80 Q120 60 130 40 Q140 20 130 0"/>
+            <path class="steam-3" d="M160 85 Q150 65 160 45 Q170 25 160 5"/>
+          </g>
+
+          <!-- основа (видимое содержимое) -->
+          <path d="M70 340 Q65 260 90 175 Q110 100 130 85 Q150 100 170 175 Q195 260 190 340 Z" fill="#3d1f0f"/>
+
+          <!-- мясо -->
+          <path d="M85 112 Q107 104 130 112 Q153 120 175 112" stroke="#7c2d12" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <path d="M82 132 Q107 122 130 130 Q153 138 178 130" stroke="#8b3a1f" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+          <!-- зелень -->
+          <path d="M85 152 Q107 144 130 152 Q153 160 175 152" stroke="#65a30d" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+          <!-- помидоры -->
+          <circle cx="100" cy="170" r="7" fill="#dc2626"/>
+          <circle cx="158" cy="172" r="6" fill="#dc2626"/>
+
+          <!-- бумага -->
+          <path d="M65 340 Q60 260 85 200 Q106 190 130 190 Q154 190 175 200 Q200 260 195 340 Z" fill="#d4bc8c"/>
+
+          <!-- складки бумаги -->
+          <path d="M70 252 Q130 267 190 252" stroke="#b9a578" stroke-width="1.5" fill="none" opacity=".5"/>
+          <path d="M67 287 Q130 302 193 287" stroke="#b9a578" stroke-width="1.5" fill="none" opacity=".5"/>
+          <path d="M64 322 Q130 337 196 322" stroke="#b9a578" stroke-width="1.5" fill="none" opacity=".5"/>
+
+          <!-- соус, стекающий на бумагу -->
+          <path d="M115 178 Q118 200 116 214" stroke="#fbbf24" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <path d="M145 180 Q148 202 146 216" stroke="#fbbf24" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <p class="sub">Медленно запечённое мясо, тонкий лаваш, свежие травы и соус, который мы готовим сами. Без спешки — как в девяносто восьмом.</p>
+      <div class="hero-cta">
+        <a href="menu.html" class="btn btn-solid">Смотреть меню</a>
+        <a href="contacts.html" class="btn">Как нас найти</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">✦</span>
+      <span>Старая Кухня<small>Шаурма · с 1998</small></span>
+    </a>
+    <ul class="fnav">
+      <li><a href="menu.html">Меню</a></li>
+      <li><a href="about.html">О нас</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+    <p class="copy">© 1998–2024 · Старая Кухня · Все права защищены</p>
+  </div>
+</footer>
+
+</body>
+</html>
